@@ -91,7 +91,7 @@ bool DateTime::setDay(unsigned long day) {
 }
 
 bool DateTime::setHour(unsigned long hour) {
-  if (hour < 0 || hour > 23) {
+  if (hour > 23) {
     resetToEpoch();
     return false;
   }
@@ -100,7 +100,7 @@ bool DateTime::setHour(unsigned long hour) {
 }
 
 bool DateTime::setMinute(unsigned long minute) {
-  if (minute < 0 || minute > 59) {
+  if (minute > 59) {
     resetToEpoch();
     return false;
   }
@@ -109,7 +109,7 @@ bool DateTime::setMinute(unsigned long minute) {
 }
 
 bool DateTime::setSecond(unsigned long second) {
-  if (second < 0 || second > 59) {
+  if (second > 59) {
     resetToEpoch();
     return false;
   }
