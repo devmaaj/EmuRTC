@@ -46,7 +46,7 @@ DateTime EmuRTC::getSystemDateTime() {
     }
   }
 
-  int daysInMonth[] = { 31, (isLeapYear(year) ? 29 : 28), 31, 30, 31, 30, 31, 31, 30, 31, 30, 31 };
+  unsigned int daysInMonth[] = { 31, (isLeapYear(year) ? 29U : 28), 31, 30, 31, 30, 31, 31, 30, 31, 30, 31 };
   unsigned long month = 0;
   while (days >= daysInMonth[month]) {
     days -= daysInMonth[month];
