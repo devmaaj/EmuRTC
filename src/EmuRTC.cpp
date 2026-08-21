@@ -30,7 +30,7 @@ void EmuRTC::setSystemDateTime(DateTime dt) {
 
 DateTime EmuRTC::getSystemDateTime() {
   unsigned long updatedTimestamp = timestamp + (millis() - millisref) / 1000;
-  unsigned long days = updatedTimestamp / (24 * 60 * 60);
+  unsigned long days = updatedTimestamp / (24UL * 60 * 60);
   unsigned long hours = (updatedTimestamp / (60 * 60)) % 24;
   unsigned long minutes = (updatedTimestamp / 60) % 60;
   unsigned long seconds = updatedTimestamp % 60;
